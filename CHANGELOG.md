@@ -9,6 +9,10 @@ Site: https://eaglepack.in  |  Data sheet: "Eaglepack Website Data Sheet" (Googl
 - Facility and Quality section (verified facts only)
 - Form extras (file attachment, marketing consent), SEO, analytics and central enquiry tracking
 
+## v1.7 - 22 Dec 2026
+- Seasonal snowfall on every page (soft, light, works on dark and light sections)
+- Runs 22 Dec 2026 to 2 Jan 2027 IST and switches off by itself on 3 Jan; off for reduced-motion and data-saver visitors
+
 ## v1.6 - 12 Nov 2026
 - Faster loading: hero video compressed (2.0 MB to 0.8 MB webm, 1.4 MB to 0.7 MB mp4); video skipped on Data Saver or 2G connections; Manrope font loaded as one variable-weight file
 
