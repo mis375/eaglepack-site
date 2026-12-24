@@ -9,6 +9,12 @@ Site: https://eaglepack.in  |  Data sheet: "Eaglepack Website Data Sheet" (Googl
 - Facility and Quality section (verified facts only)
 - Form extras (file attachment, marketing consent), SEO, analytics and central enquiry tracking
 
+## v1.8 - 24 Dec 2026
+- Christmas and New Year theme (24 Dec to 2 Jan, IST): greeting bar with string lights, snow, stars, baubles and gift box on the home hero
+- 24-25 Dec Merry Christmas; 26-30 Dec Season's Greetings; 31 Dec live countdown to midnight with fireworks; 1-2 Jan Happy New Year 2027
+- Inner pages get the bar, lights and soft snow only; phones get shorter bar text; theme ends by itself on 3 Jan
+- Replaces the plain snowfall of v1.7
+
 ## v1.7 - 22 Dec 2026
 - Seasonal snowfall on every page (soft, light, works on dark and light sections)
 - Runs 22 Dec 2026 to 2 Jan 2027 IST and switches off by itself on 3 Jan; off for reduced-motion and data-saver visitors

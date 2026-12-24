@@ -1,0 +1,46 @@
+/* Christmas and New Year theme (24 Dec to 2 Jan): silver, ice-blue and warm white */
+body.fest{--fest-h:38px;--ice:#bcd9f2}
+body.fest .site-header{top:var(--fest-h)}
+body.fest main{padding-top:var(--fest-h)}
+body.fest .drawer{top:calc(var(--head-h-s) + var(--fest-h))}
+.fest-bar{position:fixed;inset:0 0 auto 0;z-index:60;height:38px;background:#07141f;color:#e8f1fa;display:flex;align-items:center;justify-content:center;gap:14px;padding:0 44px;font:600 12.5px/1 var(--font);letter-spacing:.02em;border-bottom:1px solid rgba(188,217,242,.32)}
+.fest-bar .msg{display:flex;align-items:center;gap:10px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fest-bar .sep{width:1px;height:14px;background:rgba(188,217,242,.45)}
+.fest-bar .cd{font-variant-numeric:tabular-nums;color:#fff;font-weight:700}
+.fest-bar .x{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:26px;height:26px;border:0;background:transparent;color:#e8f1fa;opacity:.7;cursor:pointer;font-size:18px;line-height:1;border-radius:50%}
+.fest-bar .x:hover{opacity:1;background:rgba(255,255,255,.08)}
+.fest-bar .g-short{display:none}
+.fest-lights{position:absolute;left:0;right:0;bottom:-7px;height:8px;pointer-events:none}
+.fest-lights i{position:absolute;top:0;width:5px;height:5px;border-radius:50%;background:var(--c,#fff4d6);box-shadow:0 0 8px 2px var(--c,#fff4d6);opacity:.25;animation:ftw 3.2s ease-in-out infinite}
+@keyframes ftw{0%,100%{opacity:.22;transform:scale(.8)}50%{opacity:.95;transform:scale(1.1)}}
+.fest-ic{width:18px;height:18px;flex:none;color:#bcd9f2;animation:fspin 14s linear infinite}
+.fest-ic.star{animation:ftwk 2.4s ease-in-out infinite;color:#f2d98a}
+@keyframes fspin{to{transform:rotate(360deg)}}
+@keyframes ftwk{0%,100%{opacity:.6;transform:scale(.85)}50%{opacity:1;transform:scale(1.1)}}
+.fest-cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+body.fest .hero-copy{position:relative;z-index:2}
+body.fest .page-hero>.container{position:relative;z-index:2}
+body.fest .hero-video-sec .shade::after{content:"";position:absolute;inset:0;background:rgba(5,14,24,.34)}
+/* hanging baubles */
+.fest-baubles{position:absolute;top:calc(var(--head-h) - 2px);right:0;left:0;z-index:2;pointer-events:none}
+.fest-baubles span{position:absolute;top:0;display:block;transform-origin:50% 0;animation:fsw 5.5s ease-in-out infinite}
+.fest-baubles .b1{right:max(70px,7vw);width:54px}
+.fest-baubles .b2{right:calc(max(70px,7vw) + 90px);width:42px;animation-duration:6.5s;animation-delay:-2s}
+.fest-baubles .b2 svg{margin-top:-22px}
+.fest-bauble{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 0 12px rgba(188,217,242,.55))}
+@keyframes fsw{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+/* gift box line art */
+.fest-gift{position:absolute;right:max(24px,4vw);bottom:30px;z-index:2;width:92px;pointer-events:none;filter:drop-shadow(0 0 10px rgba(188,217,242,.45))}
+.fest-gift .tw{animation:ftwk 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center;fill:#f2d98a}
+.fest-gift .tw2{animation-delay:-1.2s}
+body.fest .hero-video-sec{min-height:calc(100vh - var(--fest-h))}
+@media (max-width:900px){.fest-baubles{display:none}}
+@media (max-width:760px){
+ body.fest{--fest-h:34px}
+ .fest-bar{height:34px;font-size:11px;padding:0 36px;gap:8px}
+ .fest-bar .g-long,.fest-bar .d2{display:none}
+ .fest-bar .g-short{display:inline}
+ .fest-gift{display:none}
+ body.fest .hero-video-sec{min-height:0}
+}
+@media (prefers-reduced-motion:reduce){.fest-lights i,.fest-ic,.fest-baubles span,.fest-gift .tw{animation:none}.fest-lights i{opacity:.6}}
